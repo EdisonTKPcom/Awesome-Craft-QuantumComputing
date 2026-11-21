@@ -1,0 +1,26 @@
+amazon-braket/amazon-braket-sdk-python	371	200	Apache-2.0	Python	2026-11-20	0
+quantumlib/Cirq	5105	1299	Apache-2.0	Python	2026-11-21	0
+NVIDIA/cuda-quantum	1204	501	Apache-2.0	C++	2026-11-21	0
+PennyLaneAI/pennylane	3531	894	Apache-2.0	Python	2026-11-21	0
+ProjectQ-Framework/ProjectQ	974	293	Apache-2.0	Python	2024-04-23	0
+rigetti/pyquil	1499	366	Apache-2.0	Python	2026-10-30	0
+Qiskit/qiskit	7989	3137	Apache-2.0	Python	2026-11-21	0
+microsoft/qdk	1043	228	MIT	Rust	2026-11-21	0
+XanaduAI/strawberryfields	851	228	Apache-2.0	Python	2026-01-16	1
+Qiskit/qiskit-aer	716	456	Apache-2.0	C++	2026-11-13	0
+quantumlib/qsim	716	222	Apache-2.0	C++	2026-11-17	0
+QuEST-Kit/QuEST	499	204	MIT	C++	2026-09-24	0
+qulacs/qulacs	536	151	MIT	C++	2026-11-20	0
+qutip/qutip	2106	814	BSD-3-Clause	Python	2026-11-20	0
+BQSKit/bqskit	189	61	NOASSERTION	OpenQASM	2026-08-11	0
+softwareQinc/staq	188	33	MIT	OpenQASM	2026-01-20	0
+Quantinuum/tket	319	69	Apache-2.0	C++	2026-11-17	0
+unitaryfoundation/mitiq	448	248	GPL-3.0	Python	2026-11-19	0
+oscarhiggott/PyMatching	377	79	Apache-2.0	C++	2026-05-22	0
+quantumlib/Stim	851	246	Apache-2.0	C++	2026-10-29	0
+quantumlib/OpenFermion	1750	444	Apache-2.0	Python	2026-10-28	0
+qiskit-community/qiskit-nature	400	231	Apache-2.0	Python	2026-08-13	0
+tensorflow/quantum	2205	678	Apache-2.0	Python	2026-11-20	0
+openqasm/openqasm	1529	369	Apache-2.0	Python	2026-11-11	0
+microsoft/QuantumKatas	4920	1250	MIT	Jupyter Notebook	2024-01-12	1
+QuantumBFS/Yao.jl	1049	131	NOASSERTION	Julia	2026-11-19	0
