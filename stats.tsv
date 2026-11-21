@@ -24,3 +24,4 @@ tensorflow/quantum	2205	678	Apache-2.0	Python	2026-11-20	0
 openqasm/openqasm	1529	369	Apache-2.0	Python	2026-11-11	0
 microsoft/QuantumKatas	4920	1250	MIT	Jupyter Notebook	2024-01-12	1
 QuantumBFS/Yao.jl	1049	131	NOASSERTION	Julia	2026-11-19	0
+NVIDIA/cuQuantum	506	104	BSD-3-Clause	Jupyter Notebook	2026-11-12	0

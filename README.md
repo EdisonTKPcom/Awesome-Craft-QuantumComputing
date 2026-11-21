@@ -6,15 +6,15 @@
 
 <img src="assets/craft-quantumcomputing.svg" alt="Pixel-art evening workshop with a generic optical table, glowing nodes and a small instrument rack, labelled CRAFT QUANTUM" width="100%">
 
-![Tools](https://img.shields.io/badge/tools-26-6366f1?style=for-the-badge)
+![Tools](https://img.shields.io/badge/tools-27-6366f1?style=for-the-badge)
 [![Categories](https://img.shields.io/badge/categories-6-0ea5e9?style=for-the-badge)](#contents)
-[![Combined stars](https://img.shields.io/badge/combined_stars-41.4k-f59e0b?style=for-the-badge&logo=github)](#-leaderboard)
+[![Combined stars](https://img.shields.io/badge/combined_stars-41.9k-f59e0b?style=for-the-badge&logo=github)](#-leaderboard)
 [![Stars](https://img.shields.io/github/stars/EdisonTKPcom/Awesome-Craft-QuantumComputing?style=for-the-badge&color=22c55e)](https://github.com/EdisonTKPcom/Awesome-Craft-QuantumComputing/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/EdisonTKPcom/Awesome-Craft-QuantumComputing?style=for-the-badge&color=ec4899)](https://github.com/EdisonTKPcom/Awesome-Craft-QuantumComputing/commits/main)
 
 </div>
 
-This list covers open-source software for writing, simulating, compiling and studying quantum programs: SDKs, simulators, compilers, error-correction and mitigation libraries, chemistry and quantum-machine-learning packages, and a short set of language and learning repositories. It is not a hardware catalogue, and it does not treat vendor roadmaps or qubit-count announcements as results. Those claims should be read as <span class="ev-goal">GOAL</span> unless a paper or a measured benchmark is cited. Descriptions come from each project's own README. Every GitHub entry below was checked on 2026-11-22.
+This list covers open-source software for writing, simulating, compiling and studying quantum programs: SDKs, simulators, compilers, error-correction and mitigation libraries, chemistry and quantum-machine-learning packages, and a short set of language and learning repositories. Amazon Braket tooling also appears in Awesome Craft AWS, and NVIDIA's cuQuantum samples also appear in Awesome Craft CUDA. The Quantum Development Kit is the open toolchain around Q# and Azure Quantum. Cirq is developed by Google, but it is a quantum SDK rather than a Google Cloud product, so it is listed here rather than in Awesome Craft GCP. It is not a hardware catalogue, and it does not treat vendor roadmaps or qubit-count announcements as results. Those claims should be read as <span class="ev-goal">GOAL</span> unless a paper or a measured benchmark is cited. Descriptions come from each project's own README. Every GitHub entry below was checked on 2026-11-22.
 
 ## Contents
 
@@ -38,11 +38,11 @@ This list covers open-source software for writing, simulating, compiling and stu
 
 <table>
 <tr>
-<td align="center"><h2><span class="ev-fact">26</span></h2>listed projects</td>
+<td align="center"><h2><span class="ev-fact">27</span></h2>listed projects</td>
 <td align="center"><h2><span class="ev-fact">6</span></h2>categories</td>
-<td align="center"><h2><span class="ev-est">41.4k</span></h2>combined GitHub stars</td>
-<td align="center"><h2><span class="ev-est">12.8k</span></h2>combined forks</td>
-<td align="center"><h2><span class="ev-est">18/26</span></h2>pushed in the last 30 days</td>
+<td align="center"><h2><span class="ev-est">41.9k</span></h2>combined GitHub stars</td>
+<td align="center"><h2><span class="ev-est">12.9k</span></h2>combined forks</td>
+<td align="center"><h2><span class="ev-est">19/27</span></h2>pushed in the last 30 days</td>
 <td align="center"><h2><span class="ev-fact">6</span></h2>languages</td>
 </tr>
 </table>
@@ -63,8 +63,8 @@ This snapshot's dashboard has no GOAL figures. None of the dashboard numbers com
 - Star counts, fork counts, licences and archived flags are <span class="ev-fact">FACT</span> values from each project's public GitHub repository page on 2026-11-22. The unauthenticated GitHub REST API was rate-limited on the machine that built this snapshot, so those pages were used instead of `GET /repos`.
 - Last-push dates are <span class="ev-fact">FACT</span> values from each repository's commits Atom feed on 2026-11-22. Existence of every GitHub URL was checked with `git ls-remote`.
 - Primary languages are <span class="ev-fact">FACT</span> values from the shields.io GitHub linguist language badge on 2026-11-22. Repositories with no detectable language are omitted from the language count.
-- Combined stars (<span class="ev-est">41.4k</span>) and combined forks (<span class="ev-est">12.8k</span>) are <span class="ev-est">ESTIMATE</span>s: the arithmetic sum of those per-repository FACT counts, with no weighting and no unique-user deduplication. A person who stars two projects is counted twice. The totals cover only repositories for which that field was counted (26 of 26 entries for stars, 26 of 26 for forks).
-- Pushed in the last 30 days (<span class="ev-est">18/26</span>) is an <span class="ev-est">ESTIMATE</span>: the number of listed entries whose FACT last-push date is on or after 2026-10-23. The denominator is the number of entries for which a date was counted.
+- Combined stars (<span class="ev-est">41.9k</span>) and combined forks (<span class="ev-est">12.9k</span>) are <span class="ev-est">ESTIMATE</span>s: the arithmetic sum of those per-repository FACT counts, with no weighting and no unique-user deduplication. A person who stars two projects is counted twice. The totals cover only repositories for which that field was counted (27 of 27 entries for stars, 27 of 27 for forks).
+- Pushed in the last 30 days (<span class="ev-est">19/27</span>) is an <span class="ev-est">ESTIMATE</span>: the number of listed entries whose FACT last-push date is on or after 2026-10-23. The denominator is the number of entries for which a date was counted.
 - Language and category counts, and the licence badges, are <span class="ev-est">ESTIMATE</span>s of FACT fields. Star badges next to each entry update live and may differ from this snapshot.
 
 ### 🏆 Leaderboard
@@ -94,7 +94,7 @@ These category totals are ESTIMATE sums of the per-repository FACT star counts.
 pie showData
     title Combined GitHub stars by category
     "SDKs" : 22567
-    "Simulators" : 4573
+    "Simulators" : 5079
     "Compilers and transpilers" : 696
     "Error correction and mitigation" : 1676
     "Chemistry and quantum machine learning" : 4355
@@ -103,7 +103,7 @@ pie showData
 
 ### Licences
 
-![Apache-2.0](https://img.shields.io/badge/Apache--2.0-17-64748b?style=flat-square) ![MIT](https://img.shields.io/badge/MIT-5-64748b?style=flat-square) ![Custom](https://img.shields.io/badge/Custom-2-64748b?style=flat-square) ![BSD-3-Clause](https://img.shields.io/badge/BSD--3--Clause-1-64748b?style=flat-square) ![GPL-3.0](https://img.shields.io/badge/GPL--3.0-1-64748b?style=flat-square)
+![Apache-2.0](https://img.shields.io/badge/Apache--2.0-17-64748b?style=flat-square) ![MIT](https://img.shields.io/badge/MIT-5-64748b?style=flat-square) ![BSD-3-Clause](https://img.shields.io/badge/BSD--3--Clause-2-64748b?style=flat-square) ![Custom](https://img.shields.io/badge/Custom-2-64748b?style=flat-square) ![GPL-3.0](https://img.shields.io/badge/GPL--3.0-1-64748b?style=flat-square)
 
 These badge counts are ESTIMATE tallies of the SPDX identifier recorded for each repository. "Custom" or "None" means GitHub could not match a standard SPDX licence. Where a licence file in the tree could be read, the entry text names it. Read each project licence before you use it. Archived projects, stale repositories, and cases where GitHub could not match a standard SPDX licence are flagged in the entry text.
 
@@ -111,9 +111,9 @@ These badge counts are ESTIMATE tallies of the SPDX identifier recorded for each
 
 Language bindings and programming frameworks for writing quantum programs. Strawberry Fields has been archived. ProjectQ has not been pushed in more than a year.
 
-- [Amazon Braket SDK](https://github.com/amazon-braket/amazon-braket-sdk-python) - Open-source Python library that provides a framework for interacting with quantum computing hardware devices through Amazon Braket. ![Stars](https://img.shields.io/github/stars/amazon-braket/amazon-braket-sdk-python?style=flat-square&label=%E2%AD%90)
+- [Amazon Braket SDK](https://github.com/amazon-braket/amazon-braket-sdk-python) - Open-source Python library that provides a framework for interacting with quantum computing hardware devices through Amazon Braket. Also listed in Awesome Craft AWS. ![Stars](https://img.shields.io/github/stars/amazon-braket/amazon-braket-sdk-python?style=flat-square&label=%E2%AD%90)
 - [Cirq](https://github.com/quantumlib/Cirq) - Python package for writing, manipulating and running quantum circuits on quantum computers and simulators. ![Stars](https://img.shields.io/github/stars/quantumlib/Cirq?style=flat-square&label=%E2%AD%90)
-- [CUDA-Q](https://github.com/NVIDIA/cuda-quantum) - Platform for hybrid quantum-classical computers, with C++ and Python tools including the nvq++ compiler, a runtime, and CPU and GPU backends for development and testing. ![Stars](https://img.shields.io/github/stars/NVIDIA/cuda-quantum?style=flat-square&label=%E2%AD%90)
+- [CUDA-Q](https://github.com/NVIDIA/cuda-quantum) - Platform for hybrid quantum-classical computers, with C++ and Python tools including the nvq++ compiler, a runtime, and CPU and GPU backends for development and testing. Related NVIDIA simulation samples are listed in Awesome Craft CUDA. ![Stars](https://img.shields.io/github/stars/NVIDIA/cuda-quantum?style=flat-square&label=%E2%AD%90)
 - [PennyLane](https://github.com/PennyLaneAI/pennylane) - Python library for building quantum algorithms, including work in quantum chemistry, quantum information, optimization and quantum machine learning. ![Stars](https://img.shields.io/github/stars/PennyLaneAI/pennylane?style=flat-square&label=%E2%AD%90)
 - [ProjectQ](https://github.com/ProjectQ-Framework/ProjectQ) - Open-source software framework for quantum computing. The last push in this snapshot was 2024-04-23. ![Stars](https://img.shields.io/github/stars/ProjectQ-Framework/ProjectQ?style=flat-square&label=%E2%AD%90)
 - [pyQuil](https://github.com/rigetti/pyquil) - Python library for quantum programming using Quil, the quantum instruction language developed at Rigetti Computing. ![Stars](https://img.shields.io/github/stars/rigetti/pyquil?style=flat-square&label=%E2%AD%90)
@@ -125,7 +125,8 @@ Language bindings and programming frameworks for writing quantum programs. Straw
 
 Local and high-performance simulators for quantum circuits and open quantum systems.
 
-- [Aer](https://github.com/Qiskit/qiskit-aer) - High-performance simulator for quantum circuits that includes noise models. ![Stars](https://img.shields.io/github/stars/Qiskit/qiskit-aer?style=flat-square&label=%E2%AD%90)
+- [Aer](https://github.com/Qiskit/qiskit-aer) - A high-performance simulator for quantum circuits written in Qiskit, including realistic noise models. The project is in reduced maintenance mode, with maintainers addressing critical bug fixes. ![Stars](https://img.shields.io/github/stars/Qiskit/qiskit-aer?style=flat-square&label=%E2%AD%90)
+- [cuQuantum](https://github.com/NVIDIA/cuQuantum) - Public samples, benchmarks and the open cuQuantum Python project for the NVIDIA cuQuantum SDK. The samples are BSD 3-Clause; the SDK libraries themselves are separately licensed and generally require a proprietary install. Also listed in Awesome Craft CUDA. ![Stars](https://img.shields.io/github/stars/NVIDIA/cuQuantum?style=flat-square&label=%E2%AD%90)
 - [qsim](https://github.com/quantumlib/qsim) - Fast C++ and Python library for state-vector simulation of quantum circuits. ![Stars](https://img.shields.io/github/stars/quantumlib/qsim?style=flat-square&label=%E2%AD%90)
 - [QuEST](https://github.com/QuEST-Kit/QuEST) - High-performance simulator of quantum statevectors and density matrices. ![Stars](https://img.shields.io/github/stars/QuEST-Kit/QuEST?style=flat-square&label=%E2%AD%90)
 - [Qulacs](https://github.com/qulacs/qulacs) - Python and C++ library for fast simulation of large, noisy or parametric quantum circuits. ![Stars](https://img.shields.io/github/stars/qulacs/qulacs?style=flat-square&label=%E2%AD%90)
